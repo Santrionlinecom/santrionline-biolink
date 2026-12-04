@@ -18,6 +18,8 @@ export const GRUP_APP: Grup[] = [
 		{ href: APP + "/asmaul-husna", label: "Asmaul Husna", ket: "99 nama Allah, makna & teladan" },
 		{ href: APP + "/hadits-arbain", label: "Hadits Arbain", ket: "42 hadits pokok agama" },
 		{ href: APP + "/ibadah", label: "Doa, Niat & Tata Cara", ket: "Bacaan ibadah dengan rujukan kitab" },
+		{ href: APP + "/bahtsul-masail", label: "Bahtsul Masail", ket: "1.487 keputusan forum NU & pesantren, 1926\u20132026" },
+		{ href: APP + "/iq", label: "Tes Nalar Santri", ket: "Ala tes IQ, gratis, hasil langsung" },
 		{ href: APP + "/tanya", label: "Tanya Kitab", ket: "Kutipan 190+ kitab, 10 pertanyaan gratis/hari" },
 		{ href: APP + "/kursus", label: "Kursus", ket: "Materi bertahap, semuanya gratis" },
 		{ href: APP + "/les", label: "Les", ket: "Les daring & tatap muka" },
@@ -40,6 +42,7 @@ export const GRUP_APP: Grup[] = [
 		{ href: APP + "/dinasti", label: "Dinasti Islam", ket: "Peta sejarah peradaban Islam" },
 		{ href: APP + "/dunia-zaman-nabi", label: "Zaman Nabi \ufdfa", ket: "Dunia \u00b1 570\u2013632 M dan raja-raja sezaman" },
 		{ href: APP + "/ormas", label: "Ormas Islam", ket: "NU, Muhammadiyah, ormas dunia" },
+		{ href: APP + "/isra-miraj", label: "Isra Mi'raj 2027", ket: "Selasa, 5 Januari 2027 (27 Rajab 1448 H)" },
 		{ href: APP + "/hari-santri", label: "Hari Santri 2026", ket: "Twibbon, logo, sejarah & ucapan" },
 	] },
 	{ id: 'lembaga', judul: 'Untuk Lembaga', ikon: '🕌', item: [
