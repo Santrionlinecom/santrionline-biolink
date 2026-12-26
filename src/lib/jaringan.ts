@@ -8,7 +8,7 @@ export type Grup = { id: string; judul: string; ikon: string; item: Tautan[] };
 
 export const GRUP_APP: Grup[] = [
 	{ id: 'belajar', judul: 'Belajar & Ngaji', ikon: '📖', item: [
-		{ href: APP + "/kitab", label: "Perpustakaan Kitab", ket: "206 kitab turats, belajar per bab" },
+		{ href: APP + "/kitab", label: "Perpustakaan Kitab", ket: "213 kitab turats, 111 sudah terjemah" },
 		{ href: APP + "/kitab/quran", label: "Mushaf Al-Qur\u2019an", ket: "30 juz dan materi tadabbur" },
 		{ href: APP + "/al-quran", label: "Al-Qur\u2019an 114 Surat", ket: "Arab, latin, dan artinya" },
 		{ href: APP + "/al-quran/yasin", label: "Surat Yasin", ket: "83 ayat, latin dan artinya" },
@@ -70,8 +70,8 @@ export const GRUP_APP: Grup[] = [
 
 export const JUMLAH_HALAMAN_APP = GRUP_APP.reduce((n, g) => n + g.item.length, 0);
 
-// Fakta di bawah dicek ke situs live 22 Okt 2026. Ubah angka di sini bila data app berubah.
-export const JUMLAH_KITAB = 206; // kitab_catalog di app (= "206 kitab di perpustakaan" santrionline.com)
+// Fakta di bawah dicek ke situs live D1 db-app 26 Des 2026. Ubah angka di sini bila data app berubah.
+export const JUMLAH_KITAB = 213; // kitab_catalog published di app (111 sudah terjemah)
 export const KITAB_TANYA = '190+'; // klaim Tanya Kitab di header app.santrionline.com
 
 export const SITUS = [
